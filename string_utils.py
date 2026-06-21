@@ -5,7 +5,7 @@ def capitalize_words(text):
     """Capitalise the first letter of each word in a string.
 
     Args:
-        text: The input srting to process.
+        text: The input string to process.
 
     Returns:
         A new string with each word capitalised.
@@ -21,12 +21,12 @@ def truncate(text, max_length, suffix="..."):
     """Shorten a string to max_length characters.
 
     If the string is longer than max_length, it is truncated and
-    the suffix is appended. The total lenght including the suffix
+    the suffix is appended. The total length including the suffix
     will not exceed max_length.
 
     Args:
         text: The input string to truncate.
-        max_length: Maximum allowed lenght of the result.
+        max_length: Maximum allowed length of the result.
         suffix: String appended when truncation occurs (default "...").
 
     Returns:
@@ -38,7 +38,7 @@ def truncate(text, max_length, suffix="..."):
 
 
 def count_vowels(text):
-    """Count the number of vowells in a string (case-insensitive).
+    """Count the number of vowels in a string (case-insensitive).
 
     Args:
         text: The input string.
